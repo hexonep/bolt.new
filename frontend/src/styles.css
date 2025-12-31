@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: 220 25% 97%;
+  --foreground: 222 18% 14%;
+  --accent: 247 66% 58%;
+  --muted: 220 13% 92%;
+  --radius-xl: 28px;
+  --radius-lg: 18px;
+  --nav-model: bottomTabsNative;
+  --density: 1;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: hsl(var(--surface));
+  color: hsl(var(--foreground));
+}
+
+#root {
+  min-height: 100vh;
+}
